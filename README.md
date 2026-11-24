@@ -1,5 +1,9 @@
 # chacha-stage
 
+A DeepSeek Harness bundle plus a local virtual-host and desktop-pet engine. The bundle hands tools to `dsh`. A Python service in this repo runs the stage page, speech synthesis, and the pet window.
+
+# chacha-stage
+
 dsh 组合包，外加一台本机虚拟主播 / 桌宠。组合包负责把工具交给 dsh；舞台页面、口播合成和桌宠窗口由本仓库的 Python 服务提供。
 
 软件作者：[早坂茶茶Unofficial](https://space.bilibili.com/3382868)。向开源社区致敬。
